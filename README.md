@@ -29,11 +29,6 @@ CONTACT_FROM_EMAIL="Portfolio <onboarding@resend.dev>"
 ```
 Get a free Resend key at https://resend.com/api-keys
 
-## Deploy to Vercel
-1. Push this folder to GitHub.
-2. Go to https://vercel.com/new → Import your repo.
-3. Add the env vars above in **Project Settings → Environment Variables**.
-4. Click **Deploy**. That's it.
 
 ## Project Structure
 ```
@@ -51,3 +46,6 @@ All text/resume data lives in **`lib/resume-data.ts`**. Edit that one file to up
 
 ## Tech Stack
 Next.js 14 · TypeScript · Tailwind CSS · Framer Motion · next-themes · Lucide icons · Resend
+
+##VERCEL 
+https://akshat-portfolio-five.vercel.app/
